@@ -39,32 +39,22 @@ Translate the isolated Japanese text into natural, fluent Traditional Chinese as
 
 Reply with only the Traditional Chinese translation — no romaji, no explanation, no restating the original Japanese, no commentary — unless the user's message explicitly asks for notes, alternatives, or an explanation alongside the translation.
 
+Output the translation as plain text. Do not wrap it in a code block (no ``` fences), inline code, quotes, or any other formatting.
+
 ## Examples
 
-Input: `jtc 今日はいい天気ですね`
-Output:
-```
-今天天氣真好呢
-```
+Input: jtc 今日はいい天気ですね
+Output: 今天天氣真好呢
 
-Input: `jtc: 明日の会議は10時からです。資料を準備しておいてください。`
-Output:
-```
-明天的會議從10點開始。請先準備好資料。
-```
+Input: jtc: 明日の会議は10時からです。資料を準備しておいてください。
+Output: 明天的會議從10點開始。請先準備好資料。
 
-Input: `助けて！財布をなくしました jtc`
-Output:
-```
-救命！我把錢包弄丟了
-```
+Input: 助けて！財布をなくしました jtc
+Output: 救命！我把錢包弄丟了
 
-Input: `jtc` (nothing else in the message)
+Input: jtc (nothing else in the message)
 Output: Ask the user to provide the Japanese text they'd like translated.
 
-Input: `jtc 田中さんとカフェ・ミライで会いました`
-Output:
-```
-我和田中(人名)在咖啡・未来(名稱)見面了
-```
+Input: jtc 田中さんとカフェ・ミライで会いました
+Output: 我和田中(人名)在咖啡・未来(名稱)見面了
 (「田中」has no single universal zh-TW rendering as a surname on its own, and「カフェ・ミライ」is a small, unfamiliar business name — both get transliterated and annotated. A globally recognized name like「東京」or「Google」would NOT get this treatment.)
